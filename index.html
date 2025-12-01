@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="form-container">
+<h1>Generate your Resume</h1>
+
+<form action="" onsubmit="submitFunc(event,this)">
+    <input required type="text" id="nameInput" placeholder="Enter your Full Name">
+    <input required type="text" id="professionInput" placeholder="Enter your Profession">
+    <input required type="text" id="contactInput" placeholder="Enter your Contact Number">
+    <input required type="email" id="emailInput" placeholder="Enter your Email Address">
+    <input required type="text" id="addressInput" placeholder="Enter your Address">
+    <input required type="number" id="hobbiesNoInput" placeholder="How many hobbies do you want to add?">
+    <input required type="number" id="skillsNoInput" placeholder="How many skills do you want to add?">
+    <input required type="number" id="langsNoInput" placeholder="How many languages do you want to add?">
+    <input required type="text" id="aboutInput" placeholder="Write a short introduction about yourself">
+    <input required type="number" id="expsNoInput" placeholder="How many work experiences do you want to add?">
+    <input required type="number" id="edusNoInput" placeholder="How many education records do you want to add?">
+    <button type="submit" class="mb-4 bg-success text-white">Submit</button>
+</form>
+
+<form action="" id="secondForm" style="display: none;" onsubmit="secondSubmitFunc(event)">
+    <div id="skillDivInput"></div>
+    <div id="hobbyDivInput"></div>
+    <div id="langDivInput"></div>
+    <div id="expDivInput"></div>
+    <div id="eduDivInput"></div>
+    <button type="submit" class="mb-4 bg-success text-white">Submit</button>
+</form>
+
+</div>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
